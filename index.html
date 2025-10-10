@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para mi princesa💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe Script", cursive;
+      background: linear-gradient(to bottom right, #ffe6f0, #fff5fa);
+      color: #b30059;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    h1 {
+      margin-top: 30px;
+      font-size: 2.4em;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+    p {
+      font-size: 1.4em;
+      margin: 15px;
+    }
+    .rosas {
+      width: 160px;
+      margin: 20px auto;
+      animation: flotar 4s ease-in-out infinite;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    button {
+      background-color: #ff80b3;
+      border: none;
+      color: white;
+      padding: 10px 25px;
+      font-size: 1em;
+      border-radius: 25px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      margin-top: 10px;
+      transition: transform 0.2s, background 0.3s;
+    }
+    button:hover {
+      transform: scale(1.07);
+      background-color: #ff66a3;
+    }
+    audio {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Para mi princesa Sandra 🌹</h1>
+
+  <img id="rosa" class="rosas" src="https://www.freepik.es/vectores/dibujos-animados-ramo-rosas" alt="Rosas hermosas">
+
+  <p id="frase">Te amo mucho mi amor💖</p>
+
+  <button onclick="cambiarFrase()">Cambiar frase</button>
+
+  <audio autoplay loop controls hidden>
+    <source src="https://cdn.pixabay.com/download/audio/2023/03/20/audio_d58b7cdb6a.mp3?filename=romantic-piano-14127.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const frases = [
+      'Te amo mucho, mi amor 💖',
+      'Me encantas, eres mi princesa hermosa 💕',
+      'Eres lo mejor que me ha pasado 💞',
+      'Tu sonrisa ilumina mi vida 🌞',
+      'Me encantan tus chichis 💓',
+      'Mi corazón es completamente tuyo 💘'
+       'Y tu eres mia💘'
+    ];
+
+    function cambiarFrase() {
+      const texto = document.getElementById('frase');
+      const actual = frases.indexOf(texto.textContent);
+      const siguiente = (actual + 1) % frases.length;
+      texto.textContent = frases[siguiente];
+    }
+  </script>
+</body>
+</html>
